@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Categories / Shop</title>
+    <link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <header>
+      <div class="header-left">
+        <div class="text-content"><img id="siteLogo" src="../img/logo.png" alt="Logo"></div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <button data-page="home" class="nav-btn active"><a href="../Home/index.html">Home</a></button>
+          <button data-page="dashboard" class="nav-btn"><a href="../Dashboard/dash.html">Dashboard</a></button>
+          
+        </nav>
+        <button class="chat"><a href="../Chat/chat.html"><i class="fa-brands fa-openai"></i></a></button>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div class="search-wrap" aria-hidden="false">
+          <input
+            id="search"
+            class="search-input"
+            placeholder="Search products or type to filter..."
+          />
+          <div class="search-icons">
+            <button id="cameraBtn" class="icon-btn" title="Search by image">
+              📷
+            </button>
+            <button id="searchBtn" class="icon-btn" title="Search">🔍</button>
+          </div>
+          <input
+            id="imgInput"
+            type="file"
+            accept="image/*"
+            capture="environment"
+            style="display: none"
+          />
+        </div>
+
+        <div id="userArea">
+         
+          <button id="signInBtn" class="ghost"><a href="../index.html"> Sign out</a> </button>
+        </div>
+<div style="display:flex; align-items:center; gap:12px;">
+   ...
+   <button id="themeToggle" class="ghost">🌙</button>
+</div>
+        <div class="div">
+          <nav>
+<div class="dropdown">
+  <details>
+    <summary><i class="fa-solid fa-circle-user"></i> Profile</summary>
+    <ul>
+      <li title="Cart"><a href="../Cart/cart.html"><i class="fa-solid fa-cart-arrow-down"></i> </a></li>
+      <li title="Notification"><a href="../Notification/not.html"><i class="fa-solid fa-bell-slash"></i> </a></li>
+      <li title="Wishlist"><a href="../Wishlist/wish.html"><i class="fa-regular fa-bookmark"></i> </a></li>
+      <li title="Payment"><a href="../Payment/payment.html"><i class="fa-brands fa-amazon-pay"></i> </a></li>
+      <li title="FAQ"><a href="../FAQ/faq.html"><i class="fa-solid fa-person-circle-question"></i> </a></li>
+      <li title="About Us"><a href="../about us/about.html"><i class="fa-brands fa-grav"></i></a></li>
+      <li title="Setting"><a href="../Setting/setting.html"><i class="fa-solid fa-ellipsis-vertical"></i> </a></li>
+      <li title="Switch Account"><a href="../Login/signin.html"><i class="fa-solid fa-right-to-bracket"></i> </a></li>
+    </ul>
+  </details>
+</div>
+</nav>
+        </div>
+      </div>
+    </header>
+
+    <nav><strong>Categories</strong></nav>
+
+   <main>
+  <div class="category-grid" id="catGrid">
+    </div>
+</main>
+<footer class="apple-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Shop and Learn</h3>
+      <ul>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Flash Deals</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Home & Garden</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Gadgets</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Shipping Services</h3>
+      <ul>
+        <li><a href="#">Standard Shipping</a></li>
+        <li><a href="#">Express Delivery</a></li>
+        <li><a href="#">Freight Forwarding</a></li>
+        <li><a href="#">Warehouse Storage</a></li>
+        <li><a href="#">Customs Clearance</a></li>
+        <li><a href="#">Shipping Rates</a></li>
+      </ul>
+      <h3 class="secondary-title">Your Account</h3>
+      <ul>
+        <li><a href="#">My Orders</a></li>
+        <li><a href="#">Track My Package</a></li>
+        <li><a href="#">Message Center</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Ephrem Logistics</h3>
+      <ul>
+        <li><a href="#">Global Hubs</a></li>
+        <li><a href="#">Partner Program</a></li>
+        <li><a href="#">Fleet Information</a></li>
+        <li><a href="#">Delivery Status</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>For Business</h3>
+      <ul>
+        <li><a href="#">Bulk Orders</a></li>
+        <li><a href="#">Dropshipping</a></li>
+      </ul>
+      <h3 class="secondary-title">For Sellers</h3>
+      <ul>
+        <li><a href="#">Sell on Ephrem Shop</a></li>
+        <li><a href="#">Seller Center</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Our Values</h3>
+      <ul>
+        <li><a href="#">Green Logistics</a></li>
+        <li><a href="#">Safe Delivery</a></li>
+        <li><a href="#">Consumer Privacy</a></li>
+        <li><a href="#">Supplier Ethics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>About Ephrem Shop</h3>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Leadership</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Press Room</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>More ways to shop: <a href="#">Find a local agent</a> near you. Or call +251 900 000 000.</p>
+    <hr>
+    <div class="footer-legal">
+      <p>Copyright © 2026 Ephrem Shop Inc. All rights reserved.</p></div>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Shipping Policy</a>
+      </div>
+      <p class="country">International / Ethiopia</p>
+    
+  </div>
+</footer>
+<div class="footer-apps">
+
+  <h3>Download Our App</h3>
+  <p>Shop faster with our mobile and desktop apps.</p>
+
+  <div class="app-buttons">
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-google-play"></i>
+      <span>Google Play</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>App Store</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-windows"></i>
+      <span>Windows</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-linux"></i>
+      <span>Linux</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>Mac</span>
+    </a>
+
+  </div>
+
+</div>
+    <script>
+     const categoryData = [
+  { title: "Phones & Telecom", desc: "Latest smartphones, cases, and parts.", icon: "fa-mobile-screen-button" },
+  { title: "Computer & Office", desc: "Laptops, components, and networking.", icon: "fa-laptop" },
+  { title: "Consumer Electronics", desc: "Smart watches, audio, and cameras.", icon: "fa-camera-retro" },
+  { title: "Security & Protection", desc: "Surveillance, alarms, and smart locks.", icon: "fa-shield-halved" },
+
+  { title: "Women's Fashion", desc: "Dresses, tops, and accessories.", icon: "fa-person-dress" },
+  { title: "Men's Fashion", desc: "Suits, hoodies, and casual wear.", icon: "fa-shirt" },
+  { title: "Jewelry & Watches", desc: "Luxury timepieces and fine jewelry.", icon: "fa-gem" },
+  { title: "Bags & Shoes", desc: "Leather goods, sneakers, and heels.", icon: "fa-socks" },
+
+  { title: "Home & Garden", desc: "Kitchenware, decor, and pet supplies.", icon: "fa-house-chimney" },
+  { title: "Beauty & Health", desc: "Skincare, makeup, and wellness.", icon: "fa-hand-holding-medical" },
+  { title: "Mother & Kids", desc: "Baby gear, toys, and maternity wear.", icon: "fa-baby-carriage" },
+  { title: "Furniture", desc: "Office, bedroom, and outdoor sets.", icon: "fa-couch" },
+
+  { title: "Sports & Outdoors", desc: "Cycling, fishing, and gym gear.", icon: "fa-basketball" },
+  { title: "Toys & Hobbies", desc: "Remote control, dolls, and puzzles.", icon: "fa-gamepad" },
+  { title: "Books & Stationery", desc: "Learning materials and office supplies.", icon: "fa-book-open" },
+  { title: "Arts & Crafts", desc: "Sewing, painting, and DIY tools.", icon: "fa-palette" },
+
+  { title: "Automobiles", desc: "Car parts, electronics, and tools.", icon: "fa-car-side" },
+  { title: "Tools & Hardware", desc: "Power tools and home improvement.", icon: "fa-screwdriver-wrench" },
+  { title: "Industrial", desc: "Lab equipment and professional gear.", icon: "fa-microscope" },
+  { title: "Lights & Lighting", desc: "LED strips, lamps, and chandeliers.", icon: "fa-lightbulb" }
+];
+const searchInput = document.getElementById("search");
+
+searchInput.addEventListener("input", (e) => {
+  const term = e.target.value.toLowerCase();
+  const cards = document.querySelectorAll(".cat-card");
+  
+  cards.forEach(card => {
+    const title = card.querySelector(".card-title").innerText.toLowerCase();
+    const desc = card.querySelector(".card-desc").innerText.toLowerCase();
+    
+    if (title.includes(term) || desc.includes(term)) {
+      card.style.display = "flex";
+    } else {
+      card.style.display = "none";
+    }
+  });
+});
+const grid = document.getElementById("catGrid");
+grid.innerHTML = ""; 
+
+categoryData.forEach(item => {
+  const card = document.createElement("div");
+  card.className = "cat-card";
+  
+  card.innerHTML = `
+    <i class="fa-solid ${item.icon} card-icon"></i>
+    <h3 class="card-title">${item.title}</h3>
+    <p class="card-desc">${item.desc}</p>
+  `;
+  
+  card.onclick = () => openCategory(item.title);
+  grid.appendChild(card);
+});
+
+      function openCategory(name) {
+        alert(
+          "Open category: " +
+            name +
+            "\\n(You can link to a filtered products page.)"
+        );
+      }
+      document.addEventListener("DOMContentLoaded", function () {
+
+  const toggleBtn = document.getElementById("themeToggle");
+  const logo = document.getElementById("siteLogo");
+
+  function enableDarkMode() {
+    document.body.classList.add("dark");
+    localStorage.setItem("theme", "dark");
+    toggleBtn.textContent = "☀️";
+    logo.src = "../img/logo2.png";
+  }
+
+  function enableLightMode() {
+    document.body.classList.remove("dark");
+    localStorage.setItem("theme", "light");
+    toggleBtn.textContent = "🌙";
+    logo.src = "../img/logo.png";
+  }
+
+  if (localStorage.getItem("theme") === "dark") {
+    enableDarkMode();
+  }
+
+  toggleBtn.addEventListener("click", function () {
+    if (document.body.classList.contains("dark")) {
+      enableLightMode();
+    } else {
+      enableDarkMode();
+    }
+  });
+
+});
+    </script>
+  </body>
+</html>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist / Shop</title>
+    <link rel="stylesheet" href="wish.css">
+    <script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+      <div class="header-left">
+        <div class="text-content"><img id="siteLogo" src="../img/logo.png" alt="Logo"></div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <button data-page="home" class="nav-btn active"><a href="../Home/index.html">Home</a></button>
+          <button data-page="categories" class="nav-btn"><a href="../Catagories/categories.html">Categories</a></button>
+          <button data-page="dashboard" class="nav-btn"><a href="../Dashboard/dash.html">Dashboard</a></button>
+        </nav>
+        <button class="chat"><a href="../Chat/chat.html"><i class="fa-brands fa-openai"></i></a></button>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div class="search-wrap" aria-hidden="false">
+          <input
+            id="search"
+            class="search-input"
+            placeholder="Search products or type to filter..."
+          />
+          <div class="search-icons">
+            <button id="cameraBtn" class="icon-btn" title="Search by image">
+              📷
+            </button>
+            <button id="searchBtn" class="icon-btn" title="Search">🔍</button>
+          </div>
+          <input
+            id="imgInput"
+            type="file"
+            accept="image/*"
+            capture="environment"
+            style="display: none"
+          />
+        </div>
+
+        <div id="userArea">
+         
+          <button id="signInBtn" class="ghost"><a href="../index.html">Sign out</a> </button>
+        </div>
+<div style="display:flex; align-items:center; gap:12px;">
+   ...
+   <button id="themeToggle" class="ghost">🌙</button>
+</div>
+        <div class="div">
+          <nav>
+<div class="dropdown">
+  <details>
+    <summary><i class="fa-solid fa-circle-user"></i> Profile</summary>
+    <ul>
+      <li title="Cart"><a href="../Cart/cart.html"><i class="fa-solid fa-cart-arrow-down"></i> </a></li>
+      <li title="Notification"><a href="../Notification/not.html"><i class="fa-solid fa-bell-slash"></i> </a></li>
+      <li title="Payment"><a href="../Payment/payment.html"><i class="fa-brands fa-amazon-pay"></i> </a></li>
+      <li title="FAQ"><a href="../FAQ/faq.html"><i class="fa-solid fa-person-circle-question"></i> </a></li>
+      <li title="About Us"><a href="../about us/about.html"><i class="fa-brands fa-grav"></i></a></li>
+      <li title="Setting"><a href="../Setting/setting.html"><i class="fa-solid fa-ellipsis-vertical"></i> </a></li>
+      <li title="Switch Account"><a href="../Login/signin.html"><i class="fa-solid fa-right-to-bracket"></i> </a></li>
+    </ul>
+  </details>
+</div>
+</nav>
+        </div>
+      </div>
+    </header>
+<section class="wishlist-summary">
+  <h2>My Wishlist</h2>
+  <p>You have <span id="wish-count">3</span> saved items</p>
+
+  <div class="wishlist-actions">
+    <button class="move-all">
+      <i class="fa-solid fa-cart-shopping"></i> Move All to Cart
+    </button>
+
+    <button class="clear-all">
+      <i class="fa-solid fa-trash"></i> Clear Wishlist
+    </button>
+  </div>
+</section>
+
+    <main class="wishlist-container">
+
+<h2 class="wishlist-title">❤️ Your Wishlist</h2>
+
+<div class="wishlist-grid">
+
+  <div class="wish-card">
+    <img src="../img/img (3).jpg" alt="Product">
+
+    <div class="wish-info">
+      <h3>Wireless Keyboard</h3>
+
+      <div class="rating">
+        ⭐⭐⭐⭐☆
+      </div>
+
+      <p class="price">$89.99</p>
+
+      <div class="wish-actions">
+        <button class="add-cart">
+          <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+        </button>
+
+        <button class="remove">
+          <i class="fa-solid fa-trash"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wish-card">
+    <img src="../img/img (14).jpg" alt="Product">
+
+    <div class="wish-info">
+      <h3>Head-set</h3>
+
+      <div class="rating">
+        ⭐⭐⭐⭐⭐
+      </div>
+
+      <p class="price">$120.00</p>
+
+      <div class="wish-actions">
+        <button class="add-cart">
+          <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+        </button>
+
+        <button class="remove">
+          <i class="fa-solid fa-trash"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wish-card">
+    <img src="../img/img (22).jpg" alt="Product">
+
+    <div class="wish-info">
+      <h3>Couch</h3>
+
+      <div class="rating">
+        ⭐⭐⭐⭐☆
+      </div>
+
+      <p class="price">$49.00</p>
+
+      <div class="wish-actions">
+        <button class="add-cart">
+          <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+        </button>
+
+        <button class="remove">
+          <i class="fa-solid fa-trash"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</main>
+<section class="recommended">
+
+<h2>Recommended For You</h2>
+
+<div class="recommend-grid">
+
+<div class="recommend-card">
+<img src="../img/img (9).jpg">
+<h4>Best Chair</h4>
+<p>$2000</p>
+<button><i class="fa-solid fa-cart-shopping"></i> Add to Wishlist</button>
+</div>
+
+<div class="recommend-card">
+<img src="../img/img (8).jpg">
+<h4>Watch</h4>
+<p>$210</p>
+<button><i class="fa-solid fa-cart-shopping"></i> Add to Wishlist</button>
+</div>
+
+</div>
+
+</section>
+<section class="deal-section">
+
+<h2>🔥 Limited Deal</h2>
+
+<p>Special offer ends in</p>
+
+<div id="countdown"></div>
+
+</section>
+<section class="shopping-tips">
+
+<h2>Shopping Tips</h2>
+
+<ul>
+<li>✔ Save items to track price drops</li>
+<li>✔ Move products directly to your cart</li>
+<li>✔ Enable notifications for deals</li>
+<li>✔ Check product reviews before buying</li>
+</ul>
+
+</section>
+<section class="recent-products">
+
+<h2>Recently Viewed</h2>
+
+<div class="recent-grid">
+
+<div class="recent-card">
+<img src="../img/img (1).jpg">
+<p>Pc</p>
+<span>$65</span>
+<button><a href="#"><i class="fa-solid fa-bag-shopping"></i> Watch</a></button>
+</div>
+
+<div class="recent-card">
+<img src="../img/img (1).png">
+<p>Jacket</p>
+<span>$40</span>
+<button><a href="#"><i class="fa-solid fa-bag-shopping"></i> Watch</a></button>
+</div>
+
+<div class="recent-card">
+<img src="../img/img (10).jpg">
+<p>Toy</p>
+<span>$29</span>
+<button><a href="#"><i class="fa-solid fa-bag-shopping"></i> Watch</a></button>
+</div>
+<div class="recent-card">
+<img src="../img/img (11).jpg">
+<p>Toy</p>
+<span>$9</span>
+<button><a href="#"><i class="fa-solid fa-bag-shopping"></i> Watch</a></button>
+</div>
+<div class="recent-card">
+<img src="../img/img (11).png">
+<p>Pants</p>
+<span>$130</span>
+<button><a href="#"><i class="fa-solid fa-bag-shopping"></i> Watch</a></button>
+</div>
+<div class="recent-card">
+<img src="../img/img (12).jpg">
+<p>Chair</p>
+<span>$200</span>
+<button><a href="#"><i class="fa-solid fa-bag-shopping"></i> Watch</a></button>
+</div>
+</div>
+
+</section>
+
+
+
+     <footer class="apple-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Shop and Learn</h3>
+      <ul>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Flash Deals</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Home & Garden</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Gadgets</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Shipping Services</h3>
+      <ul>
+        <li><a href="#">Standard Shipping</a></li>
+        <li><a href="#">Express Delivery</a></li>
+        <li><a href="#">Freight Forwarding</a></li>
+        <li><a href="#">Warehouse Storage</a></li>
+        <li><a href="#">Customs Clearance</a></li>
+        <li><a href="#">Shipping Rates</a></li>
+      </ul>
+      <h3 class="secondary-title">Your Account</h3>
+      <ul>
+        <li><a href="#">My Orders</a></li>
+        <li><a href="#">Track My Package</a></li>
+        <li><a href="#">Message Center</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Ephrem Logistics</h3>
+      <ul>
+        <li><a href="#">Global Hubs</a></li>
+        <li><a href="#">Partner Program</a></li>
+        <li><a href="#">Fleet Information</a></li>
+        <li><a href="#">Delivery Status</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>For Business</h3>
+      <ul>
+        <li><a href="#">Bulk Orders</a></li>
+        <li><a href="#">Dropshipping</a></li>
+      </ul>
+      <h3 class="secondary-title">For Sellers</h3>
+      <ul>
+        <li><a href="#">Sell on Ephrem Shop</a></li>
+        <li><a href="#">Seller Center</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Our Values</h3>
+      <ul>
+        <li><a href="#">Green Logistics</a></li>
+        <li><a href="#">Safe Delivery</a></li>
+        <li><a href="#">Consumer Privacy</a></li>
+        <li><a href="#">Supplier Ethics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>About Ephrem Shop</h3>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Leadership</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Press Room</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>More ways to shop: <a href="#">Find a local agent</a> near you. Or call +251 900 000 000.</p>
+    <hr>
+    <div class="footer-legal">
+      <p>Copyright © 2026 Ephrem Shop Inc. All rights reserved.</p></div>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Shipping Policy</a>
+      </div>
+      <p class="country">International / Ethiopia</p>
+    
+  </div>
+</footer>
+<div class="footer-apps">
+
+  <h3>Download Our App</h3>
+  <p>Shop faster with our mobile and desktop apps.</p>
+
+  <div class="app-buttons">
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-google-play"></i>
+      <span>Google Play</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>App Store</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-windows"></i>
+      <span>Windows</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-linux"></i>
+      <span>Linux</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>Mac</span>
+    </a>
+
+  </div>
+
+</div>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const toggleBtn = document.getElementById("themeToggle");
+  const logo = document.getElementById("siteLogo");
+
+  function enableDarkMode() {
+    document.body.classList.add("dark");
+    localStorage.setItem("theme", "dark");
+    toggleBtn.textContent = "☀️";
+    logo.src = "../img/logo2.png";
+  }
+
+  function enableLightMode() {
+    document.body.classList.remove("dark");
+    localStorage.setItem("theme", "light");
+    toggleBtn.textContent = "🌙";
+    logo.src = "../img/logo.png";
+  }
+
+  if (localStorage.getItem("theme") === "dark") {
+    enableDarkMode();
+  }
+
+  toggleBtn.addEventListener("click", function () {
+    if (document.body.classList.contains("dark")) {
+      enableLightMode();
+    } else {
+      enableDarkMode();
+    }
+  });
+
+});
+ let time = 12 * 60; 
+
+    const countdown = document.getElementById("countdown");
+
+    const timer = setInterval(() => {
+        let minutes = Math.floor(time / 60);
+        let seconds = time % 60;
+
+        seconds = seconds < 10 ? "0" + seconds : seconds;
+
+        countdown.innerHTML = minutes + ":" + seconds + " Left";
+
+        if (time <= 0) {
+            clearInterval(timer);
+            countdown.innerHTML = "Deal Expired!";
+        }
+
+        time--;
+    }, 1000);
+    const scrollContainer = document.querySelector(".scroll-container");
+      const cards = document.querySelectorAll(".card");
+      let scrollSpeed = 2;
+      let isHovered = false;
+
+      cards.forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          isHovered = true;
+        });
+        card.addEventListener("mouseleave", () => {
+          isHovered = false;
+        });
+      });
+
+      function autoScroll() {
+        if (!isHovered) {
+          scrollContainer.scrollLeft += scrollSpeed;
+          if (
+            scrollContainer.scrollLeft >=
+            scrollContainer.scrollWidth - scrollContainer.clientWidth
+          ) {
+            scrollContainer.scrollLeft = 0;
+          }
+        }
+        requestAnimationFrame(autoScroll);
+      }
+
+      autoScroll();
+      document.querySelectorAll(".remove").forEach(btn=>{
+  btn.addEventListener("click",function(){
+    this.closest(".wish-card").remove();
+  });
+});
+
+</script>
+<script>
+    document.querySelectorAll(".remove").forEach(btn=>{
+  btn.addEventListener("click",function(){
+    const card = this.closest(".wish-card");
+    card.style.opacity="0";
+    card.style.transform="scale(0.8)";
+    
+    setTimeout(()=>{
+      card.remove();
+    },300);
+  });
+});
+</script>
+</body>
+</html>

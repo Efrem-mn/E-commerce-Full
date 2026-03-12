@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Payment / Shop</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
+<link rel="stylesheet" href="payment.css">
+    <script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+  <header>
+      <div class="header-left">
+        <div class="text-content"><img id="siteLogo" src="../img/logo.png" alt="Logo"></div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <button data-page="home" class="nav-btn active"><a href="../Home/index.html">Home</a></button>
+          <button data-page="categories" class="nav-btn"><a href="../Catagories/categories.html">Categories</a></button>
+          <button data-page="dashboard" class="nav-btn"><a href="../Dashboard/dash.html">Dashboard</a></button>
+
+        </nav>
+        <button class="chat"><a href="../Chat/chat.html"><i class="fa-brands fa-openai"></i></a></button>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div class="search-wrap" aria-hidden="false">
+          <input
+            id="search"
+            class="search-input"
+            placeholder="Search products or type to filter..."
+          />
+          <div class="search-icons">
+            <button id="cameraBtn" class="icon-btn" title="Search by image">
+              📷
+            </button>
+            <button id="searchBtn" class="icon-btn" title="Search">🔍</button>
+          </div>
+          <input
+            id="imgInput"
+            type="file"
+            accept="image/*"
+            capture="environment"
+            style="display: none"
+          />
+        </div>
+
+        <div id="userArea">
+         
+          <button id="signInBtn" class="ghost"><a href="../index.html"> Sign Out</a> </button>
+        </div>
+<div style="display:flex; align-items:center; gap:12px;">
+   ...
+   <button id="themeToggle" class="ghost">🌙</button>
+</div>
+        <div class="div">
+          <nav>
+<div class="dropdown">
+  <details>
+    <summary><i class="fa-solid fa-circle-user"></i> Profile</summary>
+    <ul>
+      <li title="Cart"><a href="../Cart/cart.html"><i class="fa-solid fa-cart-arrow-down"></i> </a></li>
+      <li title="Notification"><a href="../Notification/not.html"><i class="fa-solid fa-bell-slash"></i> </a></li>
+      <li title="Wishlist"><a href="../Wishlist/wish.html"><i class="fa-regular fa-bookmark"></i> </a></li>
+      <li title="FAQ"><a href="../FAQ/faq.html"><i class="fa-solid fa-person-circle-question"></i> </a></li>
+      <li title="About Us"><a href="../about us/about.html"><i class="fa-brands fa-grav"></i></a></li>
+      <li title="Setting"><a href="../Setting/setting.html"><i class="fa-solid fa-ellipsis-vertical"></i> </a></li>
+      <li title="Switch Account"><a href="../Login/signin.html"><i class="fa-solid fa-right-to-bracket"></i> </a></li>
+    </ul>
+  </details>
+</div>
+</nav>
+        </div>
+      </div>
+    </header>
+<div class="wrapper" id="app">
+    <div class="card-form">
+      <div class="card-list">
+        <div class="card-item" v-bind:class="{ '-active' : isCardFlipped }">
+          <div class="card-item__side -front">
+            <div class="card-item__focus" v-bind:class="{'-active' : focusElementStyle }" v-bind:style="focusElementStyle" ref="focusElement"></div>
+            <div class="card-item__cover">
+              <img
+              v-bind:src="'https://raw.githubusercontent.com/muhammederdem/credit-card-form/master/src/assets/images/' + currentCardBackground + '.jpeg'" class="card-item__bg">
+            </div>
+            
+            <div class="card-item__wrapper">
+              <div class="card-item__top">
+                <img src="https://raw.githubusercontent.com/muhammederdem/credit-card-form/master/src/assets/images/chip.png" class="card-item__chip">
+                <div class="card-item__type">
+                  <transition name="slide-fade-up">
+                    <img v-bind:src="'https://raw.githubusercontent.com/muhammederdem/credit-card-form/master/src/assets/images/' + getCardType + '.png'" v-if="getCardType" v-bind:key="getCardType" alt="" class="card-item__typeImg">
+                  </transition>
+                </div>
+              </div>
+              <label for="cardNumber" class="card-item__number" ref="cardNumber">
+                <template v-if="getCardType === 'amex'">
+                 <span v-for="(n, $index) in amexCardMask" :key="$index">
+                  <transition name="slide-fade-up">
+                    <div
+                      class="card-item__numberItem"
+                      v-if="$index > 4 && $index < 14 && cardNumber.length > $index && n.trim() !== ''"
+                    >*</div>
+                    <div class="card-item__numberItem"
+                      :class="{ '-active' : n.trim() === '' }"
+                      :key="$index" v-else-if="cardNumber.length > $index">
+                      {{cardNumber[$index]}}
+                    </div>
+                    <div
+                      class="card-item__numberItem"
+                      :class="{ '-active' : n.trim() === '' }"
+                      v-else
+                      :key="$index + 1"
+                    >{{n}}</div>
+                  </transition>
+                </span>
+                </template>
+
+                <template v-else>
+                  <span v-for="(n, $index) in otherCardMask" :key="$index">
+                    <transition name="slide-fade-up">
+                      <div
+                        class="card-item__numberItem"
+                        v-if="$index > 4 && $index < 15 && cardNumber.length > $index && n.trim() !== ''"
+                      >*</div>
+                      <div class="card-item__numberItem"
+                        :class="{ '-active' : n.trim() === '' }"
+                        :key="$index" v-else-if="cardNumber.length > $index">
+                        {{cardNumber[$index]}}
+                      </div>
+                      <div
+                        class="card-item__numberItem"
+                        :class="{ '-active' : n.trim() === '' }"
+                        v-else
+                        :key="$index + 1"
+                      >{{n}}</div>
+                    </transition>
+                  </span>
+                </template>
+              </label>
+              <div class="card-item__content">
+                <label for="cardName" class="card-item__info" ref="cardName">
+                  <div class="card-item__holder">Card Holder</div>
+                  <transition name="slide-fade-up">
+                    <div class="card-item__name" v-if="cardName.length" key="1">
+                      <transition-group name="slide-fade-right">
+                        <span class="card-item__nameItem" v-for="(n, $index) in cardName.replace(/\s\s+/g, ' ')" v-if="$index === $index" v-bind:key="$index + 1">{{n}}</span>
+                      </transition-group>
+                    </div>
+                    <div class="card-item__name" v-else key="2">Full Name</div>
+                  </transition>
+                </label>
+                <div class="card-item__date" ref="cardDate">
+                  <label for="cardMonth" class="card-item__dateTitle">Expires</label>
+                  <label for="cardMonth" class="card-item__dateItem">
+                    <transition name="slide-fade-up">
+                      <span v-if="cardMonth" v-bind:key="cardMonth">{{cardMonth}}</span>
+                      <span v-else key="2">MM</span>
+                    </transition>
+                  </label>
+                  /
+                  <label for="cardYear" class="card-item__dateItem">
+                    <transition name="slide-fade-up">
+                      <span v-if="cardYear" v-bind:key="cardYear">{{String(cardYear).slice(2,4)}}</span>
+                      <span v-else key="2">YY</span>
+                    </transition>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-item__side -back">
+            <div class="card-item__cover">
+              <img
+              v-bind:src="'https://raw.githubusercontent.com/muhammederdem/credit-card-form/master/src/assets/images/' + currentCardBackground + '.jpeg'" class="card-item__bg">
+            </div>
+            <div class="card-item__band"></div>
+            <div class="card-item__cvv">
+                <div class="card-item__cvvTitle">CVV</div>
+                <div class="card-item__cvvBand">
+                  <span v-for="(n, $index) in cardCvv" :key="$index">
+                    *
+                  </span>
+
+              </div>
+                <div class="card-item__type">
+                    <img v-bind:src="'https://raw.githubusercontent.com/muhammederdem/credit-card-form/master/src/assets/images/' + getCardType + '.png'" v-if="getCardType" class="card-item__typeImg">
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card-form__inner">
+        <div class="card-input">
+          <label for="cardNumber" class="card-input__label">Card Number</label>
+          <input type="text" id="cardNumber" class="card-input__input" v-mask="generateCardNumberMask" v-model="cardNumber" v-on:focus="focusInput" v-on:blur="blurInput" data-ref="cardNumber" autocomplete="off">
+        </div>
+        <div class="card-input">
+          <label for="cardName" class="card-input__label">Card Holders</label>
+          <input type="text" id="cardName" class="card-input__input" v-model="cardName" v-on:focus="focusInput" v-on:blur="blurInput" data-ref="cardName" autocomplete="off">
+        </div>
+        <div class="card-form__row">
+          <div class="card-form__col">
+            <div class="card-form__group">
+              <label for="cardMonth" class="card-input__label">Expiration Date</label>
+              <select class="card-input__input -select" id="cardMonth" v-model="cardMonth" v-on:focus="focusInput" v-on:blur="blurInput" data-ref="cardDate">
+                <option value="" disabled selected>Month</option>
+                <option v-bind:value="n < 10 ? '0' + n : n" v-for="n in 12" v-bind:disabled="n < minCardMonth" v-bind:key="n">
+                    {{n < 10 ? '0' + n : n}}
+                </option>
+              </select>
+              <select class="card-input__input -select" id="cardYear" v-model="cardYear" v-on:focus="focusInput" v-on:blur="blurInput" data-ref="cardDate">
+                <option value="" disabled selected>Year</option>
+                <option v-bind:value="$index + minCardYear" v-for="(n, $index) in 12" v-bind:key="n">
+                    {{$index + minCardYear}}
+                </option>
+              </select>
+            </div>
+          </div>
+          <div class="card-form__col -cvv">
+            <div class="card-input">
+              <label for="cardCvv" class="card-input__label">CVV</label>
+              <input type="text" class="card-input__input" id="cardCvv" v-mask="'####'" maxlength="4" v-model="cardCvv" v-on:focus="flipCard(true)" v-on:blur="flipCard(false)" autocomplete="off">
+            </div>
+          </div>
+        </div>
+
+        <button class="card-form__button" id="saveCardBtn">
+  Submit
+</button>
+
+<div class="saved-payments">
+  <h3>Saved Payment Methods</h3>
+  <div id="savedCards"></div>
+</div>
+      </div>
+    </div>
+
+  </div>
+  
+  <footer class="apple-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Shop and Learn</h3>
+      <ul>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Flash Deals</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Home & Garden</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Gadgets</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Shipping Services</h3>
+      <ul>
+        <li><a href="#">Standard Shipping</a></li>
+        <li><a href="#">Express Delivery</a></li>
+        <li><a href="#">Freight Forwarding</a></li>
+        <li><a href="#">Warehouse Storage</a></li>
+        <li><a href="#">Customs Clearance</a></li>
+        <li><a href="#">Shipping Rates</a></li>
+      </ul>
+      <h3 class="secondary-title">Your Account</h3>
+      <ul>
+        <li><a href="#">My Orders</a></li>
+        <li><a href="#">Track My Package</a></li>
+        <li><a href="#">Message Center</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Ephrem Logistics</h3>
+      <ul>
+        <li><a href="#">Global Hubs</a></li>
+        <li><a href="#">Partner Program</a></li>
+        <li><a href="#">Fleet Information</a></li>
+        <li><a href="#">Delivery Status</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>For Business</h3>
+      <ul>
+        <li><a href="#">Bulk Orders</a></li>
+        <li><a href="#">Dropshipping</a></li>
+      </ul>
+      <h3 class="secondary-title">For Sellers</h3>
+      <ul>
+        <li><a href="#">Sell on Ephrem Shop</a></li>
+        <li><a href="#">Seller Center</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Our Values</h3>
+      <ul>
+        <li><a href="#">Green Logistics</a></li>
+        <li><a href="#">Safe Delivery</a></li>
+        <li><a href="#">Consumer Privacy</a></li>
+        <li><a href="#">Supplier Ethics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>About Ephrem Shop</h3>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Leadership</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Press Room</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>More ways to shop: <a href="#">Find a local agent</a> near you. Or call +251 900 000 000.</p>
+    <hr>
+    <div class="footer-legal">
+      <p>Copyright © 2026 Ephrem Shop Inc. All rights reserved.</p></div>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Shipping Policy</a>
+      </div>
+      <p class="country">International / Ethiopia</p>
+    
+  </div>
+</footer>
+<div class="footer-apps">
+
+  <h3>Download Our App</h3>
+  <p>Shop faster with our mobile and desktop apps.</p>
+
+  <div class="app-buttons">
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-google-play"></i>
+      <span>Google Play</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>App Store</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-windows"></i>
+      <span>Windows</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-linux"></i>
+      <span>Linux</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>Mac</span>
+    </a>
+
+  </div>
+
+</div>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.10/vue.min.js'></script>
+<script src='https://unpkg.com/vue-the-mask@0.11.1/dist/vue-the-mask.js'></script><script  src="payment.js"></script>
+<script>
+const searchInput = document.getElementById("search");
+
+searchInput.addEventListener("input", (e) => {
+  const term = e.target.value.toLowerCase();
+  const cards = document.querySelectorAll(".cat-card");
+  
+  cards.forEach(card => {
+    const title = card.querySelector(".card-title").innerText.toLowerCase();
+    const desc = card.querySelector(".card-desc").innerText.toLowerCase();
+    
+    if (title.includes(term) || desc.includes(term)) {
+      card.style.display = "flex";
+    } else {
+      card.style.display = "none";
+    }
+  });
+});
+
+      document.addEventListener("DOMContentLoaded", function () {
+
+  const toggleBtn = document.getElementById("themeToggle");
+  const logo = document.getElementById("siteLogo");
+
+  function enableDarkMode() {
+    document.body.classList.add("dark");
+    localStorage.setItem("theme", "dark");
+    toggleBtn.textContent = "☀️";
+    logo.src = "../img/logo2.png";
+  }
+
+  function enableLightMode() {
+    document.body.classList.remove("dark");
+    localStorage.setItem("theme", "light");
+    toggleBtn.textContent = "🌙";
+    logo.src = "../img/logo.png";
+  }
+
+  if (localStorage.getItem("theme") === "dark") {
+    enableDarkMode();
+  }
+
+  toggleBtn.addEventListener("click", function () {
+    if (document.body.classList.contains("dark")) {
+      enableLightMode();
+    } else {
+      enableDarkMode();
+    }
+  });
+
+});
+</script>
+</body>
+</html>

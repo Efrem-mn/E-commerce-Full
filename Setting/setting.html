@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setting / Shop</title>
+    <link rel="stylesheet" href="setting.css">
+    <script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+      <div class="header-left">
+        <div class="text-content"><img id="siteLogo" src="../img/logo.png" alt="Logo"></div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <button data-page="home" class="nav-btn active"><a href="../Home/index.html">Home</a></button>
+          <button data-page="categories" class="nav-btn"><a href="../Catagories/categories.html">Categories</a></button>
+          <button data-page="dashboard" class="nav-btn"><a href="../Dashboard/dash.html">Dashboard</a></button>
+        </nav>
+        <button class="chat"><a href="../Chat/chat.html"><i class="fa-brands fa-openai"></i></a></button>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div class="search-wrap" aria-hidden="false">
+          <input
+            id="search"
+            class="search-input"
+            placeholder="Search products or type to filter..."
+          />
+          <div class="search-icons">
+            <button id="cameraBtn" class="icon-btn" title="Search by image">
+              📷
+            </button>
+            <button id="searchBtn" class="icon-btn" title="Search">🔍</button>
+          </div>
+          <input
+            id="imgInput"
+            type="file"
+            accept="image/*"
+            capture="environment"
+            style="display: none"
+          />
+        </div>
+
+        <div id="userArea">
+         
+          <button id="signInBtn" class="ghost"><a href="../index.html">Sign out</a> </button>
+        </div>
+<div style="display:flex; align-items:center; gap:12px;">
+   ...
+   <button id="themeToggle" class="ghost">🌙</button>
+</div>
+        <div class="div">
+          <nav>
+<div class="dropdown">
+  <details>
+    <summary><i class="fa-solid fa-circle-user"></i> Profile</summary>
+    <ul>
+      <li title="Cart"><a href="../Cart/cart.html"><i class="fa-solid fa-cart-arrow-down"></i> </a></li>
+      <li title="Notification"><a href="../Notification/not.html"><i class="fa-solid fa-bell-slash"></i> </a></li>
+      <li title="Wishlist"><a href="../Wishlist/wish.html"><i class="fa-regular fa-bookmark"></i> </a></li>
+      <li title="Payment"><a href="../Payment/payment.html"><i class="fa-brands fa-amazon-pay"></i> </a></li>
+      <li title="FAQ"><a href="../FAQ/faq.html"><i class="fa-solid fa-person-circle-question"></i> </a></li>
+      <li title="About Us"><a href="../about us/about.html"><i class="fa-brands fa-grav"></i></a></li>
+      <li title="Setting"><a href="../Setting/setting.html"><i class="fa-solid fa-ellipsis-vertical"></i> </a></li>
+      <li title="Switch Account"><a href="../Login/signin.html"><i class="fa-solid fa-right-to-bracket"></i> </a></li>
+    </ul>
+  </details>
+</div>
+</nav>
+        </div>
+      </div>
+    </header>
+    
+<main class="settings-main">
+  <h1>Settings</h1>
+
+  <section class="settings-section">
+    <h2><i class="fa-solid fa-user"></i> Account Settings</h2>
+    <div class="settings-item">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="EphremUser">
+    </div>
+    <div class="settings-item">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="youremail@example.com">
+    </div>
+    <div class="settings-item">
+      <button class="save-btn">Save Changes</button>
+    </div>
+  </section>
+
+  <section class="settings-section">
+    <h2><i class="fa-solid fa-bell"></i> Notifications</h2>
+    <div class="settings-item">
+      <label><input type="checkbox" checked> Email Notifications</label>
+    </div>
+    <div class="settings-item">
+      <label><input type="checkbox"> SMS Notifications</label>
+    </div>
+    <div class="settings-item">
+      <label><input type="checkbox" checked> App Push Notifications</label>
+    </div>
+  </section>
+
+  <section class="settings-section">
+    <h2><i class="fa-brands fa-cc-visa"></i> Payment Methods</h2>
+    <div class="settings-item">
+      <label>Saved Cards</label>
+      <ul class="payment-list">
+        <li>Visa •••• 1234 <button class="edit-btn">Edit</button></li>
+        <li>MasterCard •••• 5678 <button class="edit-btn">Edit</button></li>
+      </ul>
+    </div>
+    <div class="settings-item">
+      <button class="add-btn">Add New Card</button>
+    </div>
+  </section>
+
+  <section class="settings-section">
+    <h2><i class="fa-solid fa-lock"></i> Privacy & Security</h2>
+    <div class="settings-item">
+      <label><input type="checkbox"> Show my profile to others</label>
+    </div>
+    <div class="settings-item">
+      <label><input type="checkbox"> Two-factor authentication</label>
+    </div>
+    <div class="settings-item">
+      <label><input type="checkbox"> Save login devices</label>
+    </div>
+  </section>
+
+  <section class="settings-section">
+    <h2><i class="fa-solid fa-palette"></i> Appearance & Language</h2>
+    <div class="settings-item">
+      <label>Theme:</label>
+      <select id="themeSelect">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+      </select>
+    </div>
+    <div class="settings-item">
+      <label>Language:</label>
+      <select id="languageSelect">
+        <option value="en">English</option>
+        <option value="am">Amharic</option>
+        <option value="fr">French</option>
+      </select>
+    </div>
+  </section>
+</main>
+  <section class="settings-section">
+    <h2><i class="fa-solid fa-shield"></i> Account Security</h2>
+    <div class="settings-item">
+      <label for="password">Change Password</label>
+      <input type="password" id="password" placeholder="Enter new password">
+    </div>
+    <div class="settings-item">
+      <label><input type="checkbox"> Require login verification for new devices</label>
+    </div>
+    <div class="settings-item">
+      <button class="save-btn">Update Security</button>
+    </div>
+  </section>
+
+  <section class="settings-section">
+    <h2><i class="fa-solid fa-envelope-open-text"></i> Subscriptions & Offers</h2>
+    <div class="settings-item">
+      <label><input type="checkbox" checked> Promotional Emails</label>
+    </div>
+    <div class="settings-item">
+      <label><input type="checkbox"> SMS Offers & Deals</label>
+    </div>
+    <div class="settings-item">
+      <label><input type="checkbox"> App Notifications for Offers</label>
+    </div>
+  </section>
+
+  <section class="settings-section">
+    <h2><i class="fa-brands fa-google"></i> Linked Accounts</h2>
+    <div class="settings-item">
+      <button class="add-btn"><i class="fa-brands fa-google"></i> Link Google Account</button>
+    </div>
+    <div class="settings-item">
+      <button class="add-btn"><i class="fa-brands fa-facebook"></i> Link Facebook Account</button>
+    </div>
+    <div class="settings-item">
+      <button class="add-btn"><i class="fa-brands fa-apple"></i> Link Apple ID</button>
+    </div>
+  </section>
+
+  <section class="settings-section">
+    <h2><i class="fa-solid fa-list-check"></i> Activity Logs</h2>
+    <div class="settings-item">
+      <ul class="activity-list">
+        <li>Logged in from Ethiopia - 10 Mar 2026, 14:20</li>
+        <li>Changed password - 08 Mar 2026, 09:12</li>
+        <li>Purchased item #12345 - 07 Mar 2026, 16:45</li>
+        <li>Updated payment method - 05 Mar 2026, 11:30</li>
+      </ul>
+    </div>
+  </section>
+
+
+    <footer class="apple-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Shop and Learn</h3>
+      <ul>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Flash Deals</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Home & Garden</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Gadgets</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Shipping Services</h3>
+      <ul>
+        <li><a href="#">Standard Shipping</a></li>
+        <li><a href="#">Express Delivery</a></li>
+        <li><a href="#">Freight Forwarding</a></li>
+        <li><a href="#">Warehouse Storage</a></li>
+        <li><a href="#">Customs Clearance</a></li>
+        <li><a href="#">Shipping Rates</a></li>
+      </ul>
+      <h3 class="secondary-title">Your Account</h3>
+      <ul>
+        <li><a href="#">My Orders</a></li>
+        <li><a href="#">Track My Package</a></li>
+        <li><a href="#">Message Center</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Ephrem Logistics</h3>
+      <ul>
+        <li><a href="#">Global Hubs</a></li>
+        <li><a href="#">Partner Program</a></li>
+        <li><a href="#">Fleet Information</a></li>
+        <li><a href="#">Delivery Status</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>For Business</h3>
+      <ul>
+        <li><a href="#">Bulk Orders</a></li>
+        <li><a href="#">Dropshipping</a></li>
+      </ul>
+      <h3 class="secondary-title">For Sellers</h3>
+      <ul>
+        <li><a href="#">Sell on Ephrem Shop</a></li>
+        <li><a href="#">Seller Center</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Our Values</h3>
+      <ul>
+        <li><a href="#">Green Logistics</a></li>
+        <li><a href="#">Safe Delivery</a></li>
+        <li><a href="#">Consumer Privacy</a></li>
+        <li><a href="#">Supplier Ethics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>About Ephrem Shop</h3>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Leadership</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Press Room</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>More ways to shop: <a href="#">Find a local agent</a> near you. Or call +251 900 000 000.</p>
+    <hr>
+    <div class="footer-legal">
+      <p>Copyright © 2026 Ephrem Shop Inc. All rights reserved.</p></div>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Shipping Policy</a>
+      </div>
+      <p class="country">International / Ethiopia</p>
+    
+  </div>
+</footer>
+<div class="footer-apps">
+
+  <h3>Download Our App</h3>
+  <p>Shop faster with our mobile and desktop apps.</p>
+
+  <div class="app-buttons">
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-google-play"></i>
+      <span>Google Play</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>App Store</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-windows"></i>
+      <span>Windows</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-linux"></i>
+      <span>Linux</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>Mac</span>
+    </a>
+
+  </div>
+
+</div>
+
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const toggleBtn = document.getElementById("themeToggle");
+  const logo = document.getElementById("siteLogo");
+
+  function enableDarkMode() {
+    document.body.classList.add("dark");
+    localStorage.setItem("theme", "dark");
+    toggleBtn.textContent = "☀️";
+    logo.src = "../img/logo2.png";
+  }
+
+  function enableLightMode() {
+    document.body.classList.remove("dark");
+    localStorage.setItem("theme", "light");
+    toggleBtn.textContent = "🌙";
+    logo.src = "../img/logo.png";
+  }
+
+  if (localStorage.getItem("theme") === "dark") {
+    enableDarkMode();
+  }
+
+  toggleBtn.addEventListener("click", function () {
+    if (document.body.classList.contains("dark")) {
+      enableLightMode();
+    } else {
+      enableDarkMode();
+    }
+  });
+
+});
+ let time = 12 * 60; 
+
+    const countdown = document.getElementById("countdown");
+
+    const timer = setInterval(() => {
+        let minutes = Math.floor(time / 60);
+        let seconds = time % 60;
+
+        seconds = seconds < 10 ? "0" + seconds : seconds;
+
+        countdown.innerHTML = minutes + ":" + seconds + " Left";
+
+        if (time <= 0) {
+            clearInterval(timer);
+            countdown.innerHTML = "Deal Expired!";
+        }
+
+        time--;
+    }, 1000);
+    const scrollContainer = document.querySelector(".scroll-container");
+      const cards = document.querySelectorAll(".card");
+      let scrollSpeed = 2;
+      let isHovered = false;
+
+      cards.forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          isHovered = true;
+        });
+        card.addEventListener("mouseleave", () => {
+          isHovered = false;
+        });
+      });
+
+      function autoScroll() {
+        if (!isHovered) {
+          scrollContainer.scrollLeft += scrollSpeed;
+          if (
+            scrollContainer.scrollLeft >=
+            scrollContainer.scrollWidth - scrollContainer.clientWidth
+          ) {
+            scrollContainer.scrollLeft = 0;
+          }
+        }
+        requestAnimationFrame(autoScroll);
+      }
+
+      autoScroll();
+</script>
+</body>
+</html>

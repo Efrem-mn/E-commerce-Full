@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/223156cadd.js" crossorigin="anonymous"></script>
+      <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+
+  </head>
+ 
+  <body>
+    <header>
+      <div class="header-left">
+        <div class="text-content"><img id="siteLogo" src="../img/logo.png" alt="Logo"></div>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <button data-page="home" class="nav-btn active"><a href="../Home/index.html">Home</a></button>
+          <button data-page="categories" class="nav-btn"><a href="../Catagories/categories.html">Categories</a></button>
+          <button data-page="dashboard" class="nav-btn"><a href="../Dashboard/dash.html">Dashboard</a></button>
+        </nav>
+        <button class="chat"><a href="../Chat/chat.html"><i class="fa-brands fa-openai"></i></a></button>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div class="search-wrap" aria-hidden="false">
+          <input
+            id="search"
+            class="search-input"
+            placeholder="Search products or type to filter..."
+          />
+          <div class="search-icons">
+            <button id="cameraBtn" class="icon-btn" title="Search by image">
+              📷
+            </button>
+            <button id="searchBtn" class="icon-btn" title="Search">🔍</button>
+          </div>
+          <input
+            id="imgInput"
+            type="file"
+            accept="image/*"
+            capture="environment"
+            style="display: none"
+          />
+        </div>
+
+        <div id="userArea">
+         
+          <button id="signInBtn" class="ghost"><a href="../index.html">Sign out</a> </button>
+        </div>
+<div style="display:flex; align-items:center; gap:12px;">
+   ...
+   <button id="themeToggle" class="ghost">🌙</button>
+</div>
+        <div class="div">
+          <nav>
+<div class="dropdown">
+  <details>
+    <summary><i class="fa-solid fa-circle-user"></i> Profile</summary>
+    <ul>
+      <li title="Cart"><a href="../Cart/cart.html"><i class="fa-solid fa-cart-arrow-down"></i> </a></li>
+      <li title="Notification"><a href="../Notification/not.html"><i class="fa-solid fa-bell-slash"></i> </a></li>
+      <li title="Wishlist"><a href="../Wishlist/wish.html"><i class="fa-regular fa-bookmark"></i> </a></li>
+      <li title="Payment"><a href="../Payment/payment.html"><i class="fa-brands fa-amazon-pay"></i> </a></li>
+      <li title="FAQ"><a href="../FAQ/faq.html"><i class="fa-solid fa-person-circle-question"></i> </a></li>
+      <li title="About Us"><a href="../about us/about.html"><i class="fa-brands fa-grav"></i></a></li>
+      <li title="Setting"><a href="../Setting/setting.html"><i class="fa-solid fa-ellipsis-vertical"></i> </a></li>
+      <li title="Switch Account"><a href="../Login/signin.html"><i class="fa-solid fa-right-to-bracket"></i> </a></li>
+    </ul>
+  </details>
+</div>
+</nav>
+        </div>
+      </div>
+    </header>
+
+        
+        
+    </div>
+    
+<section class="pre">
+   <div class="scroll-container">
+      <div class="gallery-wrapper">
+        <div class="card">
+          <img src="../img/pics (9).png" alt="" />
+          <div class="card-text">Shirt
+          </div>
+        </div>
+
+        <div class="card">
+<img src="../img/pics (1).png" alt="" />          <div class="card-text">Pants</div>
+        </div>
+
+        <div class="card">
+<img src="../img/pics (2).png" alt="" />          <div class="card-text">Sweat Shirt</div>
+        </div>
+
+        <div class="card">
+<img src="../img/pics (3).png" alt="" />          <div class="card-text">Shorts</div>
+        </div>
+
+        <div class="card">
+<img src="../img/pics (4).png" alt="" />          <div class="card-text">Shirt</div>
+        </div>
+
+        <div class="card">
+<img src="../img/pics (5).png" alt="" />          <div class="card-text">Jacket</div>
+        </div>
+        <div class="card">
+<img src="../img/pics (6).png" alt="" />          <div class="card-text">T-Shirt</div>
+        </div>
+        <div class="card">
+<img src="../img/pics (7).png" alt="" />          <div class="card-text">Jersey</div>
+        </div>
+        <div class="card">
+<img src="../img/pics (8).png" alt="" />          <div class="card-text">T-Shirt</div>
+        </div>
+      </div>
+    </div>
+</section>
+      <h2 class="title">Featured Products</h2>
+              <p class="muted">
+                Tap a product to <span>add</span> — try the <span>"Add to cart"</span>!
+              </p>
+            <div style="display: flex; gap: 10px; align-items: center" class="fis">
+  <label class="muted">Filter by:</label>
+  <select id="categoryFilter" class="ghost">
+    <option value="">All</option>
+     <option value="Books" title="Books">🖊</option>
+     <option value="Furniture" title="Furnitures">🪑</option>
+     <option value="clothing" title="Clothing">🥼</option>
+    <option value="electronics" title="Electronics">💻</option>
+    
+    
+    <option value="toys" title="Toys">🛺</option>
+    <option value="Jewelry" title="Jewelries">👜</option>
+    <option value="Accessory" title="Accessories">🎮</option>
+   
+  </select>
+</div>
+    <section class="first">
+      <div class="product-grid">
+  <div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (1).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Black Jacket.</h3>
+          <p class="category">Addidas</p>
+        </div>
+        <span class="price">200 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (1).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Mac Book</h3>
+          <p class="category">Iphone</p>
+        </div>
+        <span class="price">20 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>5$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (2).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">What Not To Say?</h3>
+          <p class="category">Book</p>
+        </div>
+        <span class="price">13 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>2$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (3).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">KeyBoard</h3>
+          <p class="category">Mechanical Keyboard</p>
+        </div>
+        <span class="price">13 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (4).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Game</h3>
+          <p class="category">toy</p>
+        </div>
+        <span class="price">3 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (5).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Mouse</h3>
+          <p class="category">Accessories</p>
+        </div>
+        <span class="price">30 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>10$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (6).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Bible</h3>
+          <p class="category">Book</p>
+        </div>
+        <span class="price">30 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>2$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (7).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Shine Shoe</h3>
+          <p class="category">Shoe</p>
+        </div>
+        <span class="price">15 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (8).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Watch</h3>
+          <p class="category">Jewlery</p>
+        </div>
+        <span class="price">50 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (9).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Chair</h3>
+          <p class="category">Furniture</p>
+        </div>
+        <span class="price">500 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>100$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (10).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">toys</h3>
+          <p class="category">Toy</p>
+        </div>
+        <span class="price">8 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+       <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (10).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Pants</h3>
+          <p class="category">Pants</p>
+        </div>
+        <span class="price">18 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>5$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (11).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Car</h3>
+          <p class="category">Toys</p>
+        </div>
+        <span class="price">1 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (12).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Chair</h3>
+          <p class="category">Furniture</p>
+        </div>
+        <span class="price">100 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>20$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (12).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">AirForce</h3>
+          <p class="category">Shoe</p>
+        </div>
+        <span class="price">50 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+       <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (13).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Airpod</h3>
+          <p class="category">Accessories</p>
+        </div>
+        <span class="price">5 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (11).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Pants</h3>
+          <p class="category">Pants</p>
+        </div>
+        <span class="price">30 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (13).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Sport Shoe</h3>
+          <p class="category">Shoe</p>
+        </div>
+        <span class="price">70 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (14).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Head Set</h3>
+          <p class="category">Accossories</p>
+        </div>
+        <span class="price">30 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (14).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">T-Shirt</h3>
+          <p class="category">Clothe</p>
+        </div>
+        <span class="price">55 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>5$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (15).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Watch</h3>
+          <p class="category">Jewelery</p>
+        </div>
+        <span class="price">505 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>25$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+       <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (15).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Full Outfit</h3>
+          <p class="category">Clothe</p>
+        </div>
+        <span class="price">1005 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>105$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (16).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Glass</h3>
+          <p class="category">Accessories</p>
+        </div>
+        <span class="price">200 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>30$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (16).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Jacket-Outfit</h3>
+          <p class="category">Clothe</p>
+        </div>
+        <span class="price">1200 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>200$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (17).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Black-Glass</h3>
+          <p class="category">Jewelery</p>
+        </div>
+        <span class="price">120 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (18).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Nokia</h3>
+          <p class="category">Phone</p>
+        </div>
+        <span class="price">150 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (19).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">This Is A Good Guid</h3>
+          <p class="category">Book</p>
+        </div>
+        <span class="price">20 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (20).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">BlueLight Glass</h3>
+          <p class="category">Jewelery</p>
+        </div>
+        <span class="price">80 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>5$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (21).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">AirPod</h3>
+          <p class="category">Accessories</p>
+        </div>
+        <span class="price">80 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (22).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Couch</h3>
+          <p class="category">Furniture</p>
+        </div>
+        <span class="price">500 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>100$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (23).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Iphone 17</h3>
+          <p class="category">Phone</p>
+        </div>
+        <span class="price">1500 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>500$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+       <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (25).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Phone</h3>
+          <p class="category">Toy</p>
+        </div>
+        <span class="price">25 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent); background-color: transparent;">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (24).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Watch</h3>
+          <p class="category">Jewelery</p>
+        </div>
+        <span class="price">250 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Shiping <span>100$</span></p>
+</div>
+      <div class="action-row">
+        <div class="qty-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="text" value="1" style="color: var(--accent);">
+          <button>+</button>
+        </div>
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+
+
+
+</div>
+    </section>
+    <div class="seemore">
+      
+      <button><a href="#"><i class="fa-solid fa-angles-right"></i> See-More</a></button>
+    </div>
+
+
+
+    <section class="second">
+      <h2>Super Deal</h2>
+       <p>Don't miss out! Get up to <span>50%</span> OFF on selected items. Limited time offer.</p>
+       <p class="time" id="countdown">12:00 <span>Left</span></p>
+      <div class="product-grid">
+  <div class="product-card">
+    <div class="deal-badge">
+    <div class="clock">
+        <div class="hand"></div>
+    </div>
+    <span>Up to 80% off</span>
+    <div class="arrow">›</div>
+</div>
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (1).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Black Jacket.</h3>
+          <p class="category">Addidas</p>
+        </div>
+        <span class="price">200 <span>$</span></span>
+        <span class="pricenormal">100 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+  <div class="deal-badge">
+    <div class="clock">
+        <div class="hand"></div>
+    </div>
+    <span>Up to 70% off</span>
+    <div class="arrow">›</div>
+</div>
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (5).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Mouse</h3>
+          <p class="category">Accessory</p>
+        </div>
+        <span class="price">35 <span>$</span></span>
+        <span class="pricenormal">10 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+  <div class="deal-badge">
+    <div class="clock">
+        <div class="hand"></div>
+    </div>
+    <span>Up to 40% off</span>
+    <div class="arrow">›</div>
+</div>
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (13).png" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Shoe</h3>
+          <p class="category">Clothe</p>
+        </div>
+        <span class="price">200 <span>$</span></span>
+        <span class="pricenormal">100 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+  <div class="deal-badge">
+    <div class="clock">
+        <div class="hand"></div>
+    </div>
+    <span>Up to 80% off</span>
+    <div class="arrow">›</div>
+</div>
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (20).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Glass</h3>
+          <p class="category">Jewelery</p>
+        </div>
+        <span class="price">30 <span>$</span></span>
+        <span class="pricenormal">20 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="product-card">
+  <div class="deal-badge">
+    <div class="clock">
+        <div class="hand"></div>
+    </div>
+    <span>Up to 50% off</span>
+    <div class="arrow">›</div>
+</div>
+    <div class="image-placeholder">
+      <span class="placeholder-text"><img src="../img/img (3).jpg" alt=""></span>
+    </div>
+    
+    <div class="product-info">
+      <div class="title-row">
+        <div>
+          <h3 class="product-name">Keyboard</h3>
+          <p class="category">Accessories</p>
+        </div>
+        <span class="price">100 <span>$</span></span>
+        <span class="pricenormal">30 <span>$</span></span>
+      </div>
+<div class="free">
+  <p>Free Shiping</p>
+</div>
+      <div class="action-row">
+
+        <button class="buy-btn"><i class="fa-solid fa-bolt"></i> Buy</button>
+        <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i> Add</button>
+      </div>
+    </div>
+  </div>
+<div class="seemore">
+      <button><a href="#"><i class="fa-solid fa-angles-right"></i> See-More</a></button>
+    </div>
+
+
+
+</div>
+    </section>
+
+
+
+    <footer class="apple-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <h3>Shop and Learn</h3>
+      <ul>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Flash Deals</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Home & Garden</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Gadgets</a></li>
+        <li><a href="#">Accessories</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Shipping Services</h3>
+      <ul>
+        <li><a href="#">Standard Shipping</a></li>
+        <li><a href="#">Express Delivery</a></li>
+        <li><a href="#">Freight Forwarding</a></li>
+        <li><a href="#">Warehouse Storage</a></li>
+        <li><a href="#">Customs Clearance</a></li>
+        <li><a href="#">Shipping Rates</a></li>
+      </ul>
+      <h3 class="secondary-title">Your Account</h3>
+      <ul>
+        <li><a href="#">My Orders</a></li>
+        <li><a href="#">Track My Package</a></li>
+        <li><a href="#">Message Center</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Ephrem Logistics</h3>
+      <ul>
+        <li><a href="#">Global Hubs</a></li>
+        <li><a href="#">Partner Program</a></li>
+        <li><a href="#">Fleet Information</a></li>
+        <li><a href="#">Delivery Status</a></li>
+        <li><a href="#">Return Policy</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>For Business</h3>
+      <ul>
+        <li><a href="#">Bulk Orders</a></li>
+        <li><a href="#">Dropshipping</a></li>
+      </ul>
+      <h3 class="secondary-title">For Sellers</h3>
+      <ul>
+        <li><a href="#">Sell on Ephrem Shop</a></li>
+        <li><a href="#">Seller Center</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Our Values</h3>
+      <ul>
+        <li><a href="#">Green Logistics</a></li>
+        <li><a href="#">Safe Delivery</a></li>
+        <li><a href="#">Consumer Privacy</a></li>
+        <li><a href="#">Supplier Ethics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>About Ephrem Shop</h3>
+      <ul>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Leadership</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Investor Relations</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Press Room</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>More ways to shop: <a href="#">Find a local agent</a> near you. Or call +251 900 000 000.</p>
+    <hr>
+    <div class="footer-legal">
+      <p>Copyright © 2026 Ephrem Shop Inc. All rights reserved.</p></div>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Shipping Policy</a>
+      </div>
+      <p class="country">International / Ethiopia</p>
+    
+  </div>
+</footer>
+<div class="footer-apps">
+
+  <h3>Download Our App</h3>
+  <p>Shop faster with our mobile and desktop apps.</p>
+
+  <div class="app-buttons">
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-google-play"></i>
+      <span>Google Play</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>App Store</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-windows"></i>
+      <span>Windows</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-linux"></i>
+      <span>Linux</span>
+    </a>
+
+    <a href="#" class="app-btn">
+      <i class="fa-brands fa-apple"></i>
+      <span>Mac</span>
+    </a>
+
+  </div>
+
+</div>
+    <script src="app.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const toggleBtn = document.getElementById("themeToggle");
+  const logo = document.getElementById("siteLogo");
+
+  function enableDarkMode() {
+    document.body.classList.add("dark");
+    localStorage.setItem("theme", "dark");
+    toggleBtn.textContent = "☀️";
+    logo.src = "../img/logo2.png";
+  }
+
+  function enableLightMode() {
+    document.body.classList.remove("dark");
+    localStorage.setItem("theme", "light");
+    toggleBtn.textContent = "🌙";
+    logo.src = "../img/logo.png";
+  }
+
+  if (localStorage.getItem("theme") === "dark") {
+    enableDarkMode();
+  }
+
+  toggleBtn.addEventListener("click", function () {
+    if (document.body.classList.contains("dark")) {
+      enableLightMode();
+    } else {
+      enableDarkMode();
+    }
+  });
+
+});
+ let time = 12 * 60; 
+
+    const countdown = document.getElementById("countdown");
+
+    const timer = setInterval(() => {
+        let minutes = Math.floor(time / 60);
+        let seconds = time % 60;
+
+        seconds = seconds < 10 ? "0" + seconds : seconds;
+
+        countdown.innerHTML = minutes + ":" + seconds + " Left";
+
+        if (time <= 0) {
+            clearInterval(timer);
+            countdown.innerHTML = "Deal Expired!";
+        }
+
+        time--;
+    }, 1000);
+    const scrollContainer = document.querySelector(".scroll-container");
+      const cards = document.querySelectorAll(".card");
+      let scrollSpeed = 2;
+      let isHovered = false;
+
+      cards.forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          isHovered = true;
+        });
+        card.addEventListener("mouseleave", () => {
+          isHovered = false;
+        });
+      });
+
+      function autoScroll() {
+        if (!isHovered) {
+          scrollContainer.scrollLeft += scrollSpeed;
+          if (
+            scrollContainer.scrollLeft >=
+            scrollContainer.scrollWidth - scrollContainer.clientWidth
+          ) {
+            scrollContainer.scrollLeft = 0;
+          }
+        }
+        requestAnimationFrame(autoScroll);
+      }
+
+      autoScroll();
+</script>
+
+  </body>
+</html>
